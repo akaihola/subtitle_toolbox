@@ -1,0 +1,16 @@
+{
+  "template": "/home/akaihola/prg/cookiecutter-python-cli",
+  "commit": "2c6425033a7c9a6f82dc5b3dd5733f4a5afb41b6",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "Subtitle editing toolbox",
+      "project_slug": "subtitle_toolbox",
+      "author": "Antti Kaihola",
+      "email": "13725+akaihola@users.noreply.github.com",
+      "_template": "/home/akaihola/prg/cookiecutter-python-cli",
+      "_commit": "2c6425033a7c9a6f82dc5b3dd5733f4a5afb41b6"
+    }
+  },
+  "directory": null
+}

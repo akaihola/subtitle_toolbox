@@ -1,0 +1,50 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "subtitle_toolbox"
+version = "0.1.0"
+description = "Python-based tools for manipulating subtitle files"
+authors = [{name = "Antti Kaihola", email = "13725+akaihola@users.noreply.github.com"}]
+readme = "README.rst"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.0",
+    "platformdirs",
+    "srt2",
+    "typed-settings>=1.0.0",
+    "typing-extensions>=4.0.0"
+]
+
+[project.urls]
+Home = "https://github.com/akaihola/subtitle_toolbox"
+"Source Code" = "https://github.com/akaihola/subtitle_toolbox"
+"Change Log" = "https://github.com/akaihola/subtitle_toolbox/blob/main/CHANGES.rst"
+
+[tool.mypy]
+ignore_missing_imports = true
+
+[project.scripts]
+subtitle_toolbox = "subtitle_toolbox.__main__:main"
+
+[dependency-groups]
+dev = [
+    "mypy",
+    "pytest",
+]
+
+[tool.darker]
+formatter = "ruff"
+isort = true
+revision = "main..."
+src = ["src"]
+
+[tool.graylint]
+lint = [
+    "ruff check --output-format=concise",
+    "mypy",
+    "pydocstyle",
+]
+revision = "main..."
+src = ["src"]
