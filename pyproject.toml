@@ -26,7 +26,7 @@ Home = "https://github.com/akaihola/subtitle_toolbox"
 ignore_missing_imports = true
 
 [project.scripts]
-subtitle_toolbox = "subtitle_toolbox.__main__:main"
+subtitle_toolbox = "subtitle_toolbox.__main__:cli"
 
 [dependency-groups]
 dev = [
